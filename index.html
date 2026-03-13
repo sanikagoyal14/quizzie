@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizzie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1> Quizzie</h1>
+  <div class="card">
+    <input type="text" id="username" placeholder="Enter your name">
+
+    <select id="category">
+      <option value="Physics">Physics</option>
+      <option value="Chemistry">Chemistry</option>
+      <option value="Biology">Biology</option>
+      <option value="History">History</option>
+      <option value="Geography">Geography</option>
+      <option value="General">General Knowledge</option>
+      <option value="Computer Science">Computer Science</option>
+    </select>
+
+    <select id="difficulty">
+      <option value="Easy">Easy</option>
+      <option value="Medium">Medium</option>
+      <option value="Hard">Hard</option>
+    </select>
+
+    <button onclick="startQuiz()">Start Quiz</button>
+    <a href="leaderboard.html" class="link">🏆 View Leaderboard</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
